@@ -1,0 +1,2 @@
+ontology_name	release	source_url	local_path	sha256	bytes	retrieved_at_utc	traversed_relations	notes
+go-basic	releases/2026-07-26	https://release.geneontology.org/2026-07-26/ontology/go-basic.obo	data/reference/go/go-basic.obo	b08d45b268b8c24ccb2513dbbbc7d4df9f6521c099b413f79eb31e06e0fa3bcc	32227785	2026-08-24T00:00:00Z	is_a;part_of	Pinned GO basic DAG; regulates edges are deliberately excluded so regulatory descendants do not become strict cell-cycle machinery.

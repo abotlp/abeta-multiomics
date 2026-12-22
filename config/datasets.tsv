@@ -1,0 +1,7 @@
+dataset_id	assay	cell_line	cell_model	input_path	input_format	sheet_name	canonical_reason
+transcriptomics_HA	transcriptomics	HA	human astroglia	data/raw/transcriptomics_HA.csv	csv		CSV canonical; matching XLSX duplicate required for format validation.
+transcriptomics_HMC3	transcriptomics	HMC3	human microglial cell line	data/raw/transcriptomics_HMC3.csv	csv		CSV canonical; matching XLSX duplicate required for format validation.
+transcriptomics_SHSY5Y	transcriptomics	SHSY5Y	human neuroblastoma-derived neuronal model	data/raw/transcriptomics_SHSY5Y.csv	csv		CSV canonical; matching XLSX duplicate required for format validation.
+secretome_HA	secretome	HA	human astroglia	data/raw/secretome_HA.xlsx	xlsx	Hoja1	Use Hoja1 as the canonical source sheet; other sheets are audited separately.
+secretome_HMC3	secretome	HMC3	human microglial cell line	data/raw/secretome_HMC3.xlsx	xlsx	Hoja1	Use Hoja1 as the canonical source sheet; other sheets are audited separately.
+secretome_SHSY5Y	secretome	SHSY5Y	human neuroblastoma-derived neuronal model	data/raw/secretome_SHSY5Y.xlsx	xlsx	Hoja1	Use Hoja1 as the canonical source sheet; other sheets are audited separately.

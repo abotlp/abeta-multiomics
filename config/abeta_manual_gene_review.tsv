@@ -1,0 +1,5 @@
+ensembl_gene_id	gene_symbol	review_reason	reference
+ENSG00000141510	TP53	Major DNA-damage/stress-response regulator; checkpoint evidence is not sufficient alone for automatic proliferation exclusion.	https://www.uniprot.org/uniprotkb/P04637/entry
+ENSG00000070501	POLB	Primary role in base-excision DNA repair; generic DNA-replication annotation is not sufficient alone for automatic proliferation exclusion.	https://www.uniprot.org/uniprotkb/P06746/entry
+ENSG00000085563	ABCB1	ATP-dependent transporter; isolated G2/M annotation is not sufficient alone for automatic proliferation exclusion.	https://www.uniprot.org/uniprotkb/P08183/entry
+ENSG00000095002	MSH2	DNA mismatch-repair protein; DNA-damage-checkpoint evidence is not sufficient alone for automatic proliferation exclusion.	https://www.uniprot.org/uniprotkb/P43246/entry

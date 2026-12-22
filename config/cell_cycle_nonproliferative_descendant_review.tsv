@@ -1,0 +1,3 @@
+seed_term_id	review_subtree_root_id	review_label	review_reason	notes
+GO:0006260	GO:0006301	dna_damage_tolerance_and_translesion	dna_replication_descendant_nonproliferative_review	DNA-damage tolerance and translesion synthesis can reflect Aβ treatment stress/repair rather than cell proliferation; review-only when inherited solely through the DNA-replication seed.
+GO:0006260	GO:0006264	mitochondrial_dna_replication	dna_replication_descendant_nonproliferative_review	Mitochondrial DNA replication is not evidence of nuclear cell-cycle proliferation; review-only when inherited solely through the DNA-replication seed.

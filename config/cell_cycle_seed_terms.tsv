@@ -1,0 +1,26 @@
+source	term_id	term_name	axis	strictness	include_descendants	classification_use	notes
+GO_BP	GO:0007049	cell cycle	cell_cycle	broad	yes	broad_flag	Broad parent term; useful as a review flag, not sufficient alone for strict classification.
+GO_BP	GO:0000278	mitotic cell cycle	mitosis	strict	yes	main_flag	Core mitotic cell-cycle evidence.
+GO_BP	GO:1903047	mitotic cell cycle process	mitosis	strict	yes	main_flag	Core mitotic process evidence.
+GO_BP	GO:0140014	mitotic nuclear division	mitosis	strict	yes	main_flag	Direct mitotic division evidence.
+GO_BP	GO:0051301	cell division	cell_division	strict	yes	main_flag	Direct cell division evidence.
+GO_BP	GO:0006260	DNA replication	dna_replication	strict	yes	main_flag	Direct replication-phase evidence.
+GO_BP	GO:0007059	chromosome segregation	chromosome_segregation	strict	yes	main_flag	Direct chromosome segregation evidence.
+GO_BP	GO:0000910	cytokinesis	cytokinesis	strict	yes	main_flag	Direct cytokinesis evidence.
+GO_BP	GO:0000082	G1/S transition of mitotic cell cycle	checkpoint_transition	strict	yes	main_flag	Mitotic cell-cycle transition evidence.
+GO_BP	GO:0000086	G2/M transition of mitotic cell cycle	checkpoint_transition	strict	yes	main_flag	Mitotic cell-cycle transition evidence.
+GO_BP	GO:0007093	mitotic cell cycle checkpoint	checkpoint	strict	yes	main_flag	Mitotic checkpoint evidence.
+GO_BP	GO:0007346	regulation of mitotic cell cycle	regulation	broad	yes	review_only	Regulatory term; review before treating as strict cell-cycle evidence.
+GO_BP	GO:0008283	cell population proliferation	proliferation	broad	yes	review_only	Broad proliferation term matching Manuscript's cell-division concern; use as review evidence only, not strict mitotic/cell-cycle machinery.
+Reactome	R-HSA-1640170	Cell Cycle	cell_cycle	broad	yes	broad_flag	Broad pathway-level support; not sufficient alone for strict classification.
+Reactome	R-HSA-69278	Cell Cycle, Mitotic	mitosis	strict	yes	main_flag	Curated mitotic cell-cycle pathway support.
+Reactome	R-HSA-69620	Cell Cycle Checkpoints	checkpoint	strict	yes	main_flag	Curated checkpoint pathway support.
+Reactome	R-HSA-69242	S Phase	dna_replication	strict	yes	main_flag	Curated S-phase pathway support.
+Reactome	R-HSA-68886	M Phase	mitosis	strict	yes	main_flag	Curated M-phase pathway support.
+Reactome	R-HSA-73894	DNA Repair	dna_repair	broad_review	yes	review_only	DNA repair can be H2O2 or stress-related; do not treat as pure proliferation automatically.
+Reactome	R-HSA-2467813	Separation of Sister Chromatids	chromosome_segregation	strict	yes	main_flag	Observed in UniProt Reactome xrefs; direct mitotic chromosome segregation evidence.
+Reactome	R-HSA-2500257	Resolution of Sister Chromatid Cohesion	chromosome_segregation	strict	yes	main_flag	Observed in UniProt Reactome xrefs; direct sister-chromatid cohesion/segregation evidence.
+Reactome	R-HSA-9648025	EML4 and NUDC in mitotic spindle formation	mitotic_spindle	strict	yes	main_flag	Observed in UniProt Reactome xrefs; direct mitotic spindle evidence.
+Reactome	R-HSA-68877	Mitotic Prometaphase	mitosis	strict	yes	main_flag	Observed in UniProt Reactome xrefs; direct mitotic phase evidence.
+MSigDB	MSIGDB:HALLMARK_G2M_CHECKPOINT	HALLMARK_G2M_CHECKPOINT	signature_support	optional_support	no	optional_support	Optional later support only; not a primary classifier.
+MSigDB	MSIGDB:HALLMARK_E2F_TARGETS	HALLMARK_E2F_TARGETS	signature_support	optional_support	no	optional_support	Optional later support only; not a primary classifier.

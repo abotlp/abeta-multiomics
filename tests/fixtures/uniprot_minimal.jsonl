@@ -1,0 +1,2 @@
+{"accession":"PTEST1","status":"ok","payload":{"primaryAccession":"PTEST1","uniProtKBCrossReferences":[{"database":"Ensembl","properties":[{"key":"GeneId","value":"ENSG000001.7"}]}]}}
+{"accession":"PTEST2","status":"ok","payload":{"primaryAccession":"PTEST2","uniProtKBCrossReferences":[{"database":"Ensembl","properties":[{"key":"GeneId","value":"ENSG000002.3"}]}]}}

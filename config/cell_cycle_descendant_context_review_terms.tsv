@@ -1,0 +1,16 @@
+term_id	context_label	review_seed_term_ids	include_descendants	notes
+GO:0031297	replication_fork_stress_or_fidelity	GO:0006260	yes	Broader review only; do not automatically demote in this patch.
+GO:0043111	replication_fork_stress_or_fidelity	GO:0006260	yes	Broader review only; do not automatically demote in this patch.
+GO:0007056	meiotic_context	GO:0007059;GO:0051301;GO:0000910	yes	Broader review only; meiotic context is not direct evidence of mitotic proliferation in these somatic cell models.
+GO:0007129	meiotic_context	GO:0007059;GO:0051301;GO:0000910	yes	Broader review only; meiotic context is not direct evidence of mitotic proliferation in these somatic cell models.
+GO:0007130	meiotic_context	GO:0007059;GO:0051301;GO:0000910	yes	Broader review only; meiotic context is not direct evidence of mitotic proliferation in these somatic cell models.
+GO:0040038	meiotic_context	GO:0007059;GO:0051301;GO:0000910	yes	Broader review only; meiotic context is not direct evidence of mitotic proliferation in these somatic cell models.
+GO:0051309	meiotic_context	GO:0007059;GO:0051301;GO:0000910	yes	Broader review only; meiotic context is not direct evidence of mitotic proliferation in these somatic cell models.
+GO:0070197	meiotic_context	GO:0007059;GO:0051301;GO:0000910	yes	Broader review only; meiotic context is not direct evidence of mitotic proliferation in these somatic cell models.
+GO:0090306	meiotic_context	GO:0007059;GO:0051301;GO:0000910	yes	Broader review only; meiotic context is not direct evidence of mitotic proliferation in these somatic cell models.
+GO:0021847	developmental_or_cell_type_specific_division	GO:0051301	yes	Broader review only; developmental division context is not automatically reclassified.
+GO:0021849	developmental_or_cell_type_specific_division	GO:0051301	yes	Broader review only; developmental division context is not automatically reclassified.
+GO:0045200	developmental_or_cell_type_specific_division	GO:0051301	yes	Broader review only; developmental division context is not automatically reclassified.
+GO:0048103	developmental_or_cell_type_specific_division	GO:0051301	yes	Broader review only; developmental division context is not automatically reclassified.
+GO:0048133	developmental_or_cell_type_specific_division	GO:0051301	yes	Broader review only; developmental division context is not automatically reclassified.
+GO:0055059	developmental_or_cell_type_specific_division	GO:0051301	yes	Broader review only; developmental division context is not automatically reclassified.
